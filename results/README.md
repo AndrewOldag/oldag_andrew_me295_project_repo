@@ -55,3 +55,4 @@ One folder per run, in date order. Each README states the setup, commands, table
 | [`2026-11-23_audit_fixes`](2026-11-23_audit_fixes/) | Fixes for the c033 audit findings, 2026-11-23 (task c036) |
 | [`2026-11-23_zone_checks`](2026-11-23_zone_checks/) | Growth-zone placement checks, 2026-11-23 (task c034, report-only) |
 | [`2026-11-23_zone_reference`](2026-11-23_zone_reference/) | Real reference set and thresholds for the particle-path zone check (task c035, report-only) |
+| [`2026-12-07_drought_strain_rate`](2026-12-07_drought_strain_rate/) | Drought strain-rate result, accepted vs all windows (spec 2026-12-07, task c038) |

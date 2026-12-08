@@ -37,7 +37,8 @@ A growing plant root is a slender rod whose material generates its own strain: t
 - The checker contains no LLM calls
 - Remedies come from a fixed list set in advance. No free parameter tuning on data that may go into paper figures
 - Pin the model ID in config. Never commit API keys, tokens or SSH keys
-- The course paper makes claims about agent behaviour only. Tracker comparisons and biology results belong to other lab work and are out of scope
+- The course paper makes claims about agent behaviour, plus one strain-rate result from the drought and recovery roots, computed on the windows the system accepted and on all windows (Andrew, 2026-12-07; spec `docs/specs/2026-12-07_drought-strain-rate.md`). Tracker comparisons and other biology results belong to other lab work and are out of scope
+- Biology values of real roots (strain rate, REGR, growth zone, velocity) may appear in the public repo and in the paper (Andrew, 2026-12-07; masked before, Andrew 2026-10-25). Files masked before stay masked. `scripts/mask_bio.py` keeps its scope; `results/2026-12-07_drought_strain_rate/` is outside it
 - Coupled and uncoupled results on synthetic rods may be committed (Andrew, 2026-10-11). They are data, not a claim
 - Kinematics only. Do not claim stress, stiffness or a constitutive law
 - Write in a plain, flat, declarative style. Short bullets. No flourish
