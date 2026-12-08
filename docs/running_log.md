@@ -874,3 +874,288 @@ Required by the course. One entry per work session: done, remaining, bottlenecks
 - Demo: open `docs/reports/2026-10-30_lab-report-2.md`; 5 `[ANDREW]` marks left, listed in docs/agents/status/lab-report-2.md
 - Remaining: freeze v3 results and slice demo from the log; recount commits and rerun tests; finish draft Thu 29 Oct
 - Bottlenecks: freeze-v3 session (results); Andrew (remaining marks)
+
+## 2026-10-25 (build account, session freeze-v31, inbox item 9)
+- Done: main merged into `wip/lab-report-2`; `docs/reports/2026-10-30_lab-report-2.md` refreshed from the log since 23 Oct with commit hashes (freeze v3, v3.1 stop rule, real closure 19 px/h, ft2 midline, 1000 px tracks, dispatcher, repair-miss analysis); 0060c20 on `wip/lab-report-2`, not merged
+- Done: proposal section one printed page (536 words, one table); moved text after it
+- Done: factual [ANDREW] marks filled: suite 306 passed, 1 skipped, 89 s; commits 502 on main, 360 since Lab report 1, 549 all branches (recount 30 Oct). Left: 16-root real subset (no results README yet), spec-audit papers
+- Demo: `python -m pytest -q tests` prints 306 passed, 1 skipped
+- Remaining: Andrew reviews the draft; real-subset line when its README exists
+- Bottlenecks: none
+
+## 2026-11-20 (build account, session compound)
+- Done: c029 proposal `docs/proposals/2026-11-18_heldout-compound.md`, injectors `measure/render_compound.py` (4 compound, 2 novel faults), 13 tests pass, driver `scripts/synth/heldout_compound.py`, all before any run (fa459b7)
+- Done: local VM tracking checked: freeze v4 rod v3_growth_zone_clean_s26 rendered and tracked on the VM against the v4 cache, tracks within 4.2e-13 px, truth within 6.9e-18 (`scripts/synth/local_equivalence.py`)
+- Done: c029 novel-fault sizing, seeds 50-51, 16 tracker runs, 0 failed, 320 s: focus_drift 3 px, illumination_flicker 0.1 (510d287)
+- Done: c029 label sweep on the VM: 42 of 48 unremedied runs, 0 failed, then stopped (spec 2026-11-20: no tracking on the VM). 64 rods rendered
+- Done: c030 proposal `docs/proposals/2026-11-18_auditor-check.md`, 30 batches, 15 plants (seed 1118), views and rule decisions before any LLM run (6150856); repeat 0: 30 auditor runs, all ended with a report
+- Demo: `python scripts/synth/auditor_check.py eval` writes `results/2026-11-18_auditor_check/scores.md` (catches and false alarms per kind and repeat)
+- Remaining: c030 repeats 1-2 and scores; c029 remaining tracker runs on the cluster via `retrack_queue.py`, labels, methods, README
+- Bottlenecks: c029 waits for `retrack_queue.py` on main (dispatcher) and for the register_v2 question (planning)
+
+## 2026-11-20 (build account, dispatcher session, task c027)
+- Done: `scripts/retrack_queue.py` (seed, jobs, submit, fetch) with fake-relay tests (a6b0e13); alone on `wip/retrack-queue`, merged to main (2f7725a)
+- Done: wave 1 job list, 84 batch-2 failing windows, 461 jobs, worst case $1.674; wave 1b, 10 batch-1 failing windows, 69 jobs, $0.234
+- Done: proposal `docs/proposals/2026-11-18_integrated-run.md` committed before any run; `scripts/run_all.py` and tests; 1,189 windows in dispatcher order
+- Done: 1,193 base tracks fetched storage -> VM cache, md5 checked, 0 missing (1,159, then 34 after the c028 fix)
+- Done: integrated run started 14:01 on cached windows; at 464 records: 403 accepted by rule, 11 declined by rule, 10 declined by the diagnostician, 1 step limit, 39 paused; 175 LLM calls
+- Done: wave 1 on the cluster from 14:30: 10 groups, 180 tracks fetched md5 checked, 12 failed (missing output folder; fixed, rerun); registration held (inbox 49), 51 jobs not submitted
+- Done: 8 records that used a registered track and 6 roots' auditor runs set aside (`staging/c027/run/voided_register/`); c026 leftover staged root cleared after its md5 check, one missing c026 retrack copied to storage first
+- Failed: one base-track fetch stopped on an SSH rekey timeout (Link.run fixed); one fetch hung after 17:06 until 22:56 (link); the run stopped once on the seat's session limit (auditor trace set aside)
+- Demo: `python scripts/run_all.py windows` prints `1189 windows, 102 roots; batch {2: 1061, 1: 126, 'none': 2}`
+- Remaining: wave-1 groups until nothing waits; rerun paused windows; register_v2 retracks after the fix; tree baseline (B4); fresh demo 0708_c4 (B5); report (B7-B9) by Thu 26 Nov 20:00
+- Bottlenecks: cluster master up for the cycle (Andrew); register_v2 (real-calib, c031)
+
+## 2026-11-20 (build account, session real-calib, inbox item 19)
+- Done: cause of the batch-2 `arange: cannot compute length` crash: tip point edge-frozen in every frame -> all arc lengths NaN -> `np.arange(0, NaN)` in `measure/record.py` `derive()`. Not a tracker error; tracks complete (md5 match)
+- Done: fix and reproducing test (dc1cfe6); test fails before, passes after
+- Done: equivalence, 5 batch-2 windows (one per condition): 5 of 5 records identical; no retrack needed
+- Done: 21 of 33 arange windows checked on this machine from their batch-2 tracks: 21 not computable (decline by rule). 12 have tracks only on storage
+- Tests: 399 passed, 2 skipped, 2 failed (`tests/test_board.py`: task files on main other than c028 use state `open`, not a board state), 262 s
+- Demo: `python -m pytest tests/test_record_tracker.py` -> 5 passed; `results/2026-11-20_arange_fix/README.md`
+- Remaining: C3 replanned (no retracks): checker on the 12 storage tracks, rows in batch 2 `windows.csv`; 0721_m5__w0-2 has no track (logistic fit error)
+- Bottlenecks: planning (C3 plan); dispatcher (c027 board state)
+
+## 2026-11-20 (build account, session real-calib, inbox items 20-21)
+- Done: merged origin/main (a67866f); C3 as replanned: 12 batch-2 tracks copied from storage, read only, 12 of 12 md5 equal to the audit
+- Done: `scripts/check_after_fix.py`: checker on the 33 arange windows on this machine, 33 not computable; 33 rows appended to `results/2026-10-25_full_batch_2/windows.csv` with `checked_after_fix` yes, 1061 batch-2 rows unchanged; rerun writes the same file
+- Done: test `tests/test_check_after_fix.py` (rows kept, appended, rerun same); c028 done; c031 host field fixed for the board
+- Demo: `QB_TRACKER=<tracker> python scripts/check_after_fix.py --tracks staging/tracks_real_fb2` -> 33 checked, 33 not computable
+- Remaining: item 22 (c031, register_frames fix): proposal, diagnosis on the flagged c027 window, register_v2, integrity check; cluster runs after retrack_queue.py is on main
+- Bottlenecks: `tests/test_board.py` fails on c027's host field (dispatcher); retrack_queue.py on main (dispatcher)
+
+## 2026-11-20 (build account, session real-calib, inbox items 22-23)
+- Done: proposal `docs/proposals/2026-11-20_registration-fix.md` before any run; flagged window found: 0711_c5__w6-8, c027, `st1_reg2p1075`
+- Done: integrity check `checker/checks.py` `track_integrity` (336be10); flagged window: registered track 798 inversions, gap ratio 6.43, lateral 15.26 px; base track 3, 1.76, 1.03 px
+- Done: thresholds by rule from 27 freeze v4 tracks: inversions 0, gap ratio 2.4, lateral 0.081 px (4ec36af); batch-1 base tracks: 0 of 115 pass all (lateral 0 of 115)
+- Done: `register_frames_v2` and wiring (ea255ed and next); synthetic test: direct 0.03 deg error vs chained 1.2 deg; `scripts/remote/register_diag.py` written and tested, not run
+- Tests: agents env 421 passed, 3 skipped after merging main (08de5b4); register tests 5 passed in the tracker env
+- Demo: `python scripts/integrity_thresholds.py report --tracks staging/tracks_real_fb1 --out x.json` -> 115 tracks, 0 pass all
+- Remaining: register_v2 and integrity check merged to main; R1 per-pair cluster job; R5 synthetic regression on the cluster
+- Bottlenecks: Andrew (lateral threshold); planning (merge; job kind for register_diag); compound (synthetic-rod job kind)
+
+## 2026-11-21 (build account, session compound)
+- Done: c030 complete: 90 LLM auditor runs, 382 calls, 3.09 M tokens in; LLM catches 9, 8, 9 of 15 planted errors (closure_relabelled 12/12, other_rod_track 12/12, wrong_unit 0/12, doubled_frame 2/9), false alarms 20-25 of 225; rule auditor 15/15, 55/225 false alarms; Fleiss kappa 0.836. `results/2026-11-18_auditor_check/README.md`
+- Done: synthetic-rod job kind `scripts/rod_jobs.py` with 8 fake-cluster tests (e213ddb; branch `wip/rod-jobs` ready to merge); c029 cluster vs VM equivalence on 2 rods 3.5e-7 and 1.5e-12 px (limit 1e-6)
+- Done: c029 label runs on the cluster: 852 non-register runs submitted (array 7418923, 48 tasks, worst case $0.58), 329 fetched before the storage link reset and the cluster master went down (10:20)
+- Demo: `python scripts/synth/compound_queue.py jobs` prints the c029 runs not cached (825, incl. about 300 register_v2 states)
+- Remaining: fetch the 523 queued runs; submit the register_v2 states; labels committed; rules, diagnostician and single agent (3 repeats); c029 README by Thu 26 Nov 20:00
+- Bottlenecks: cluster connection master (Andrew)
+
+## 2026-11-21 (build account, dispatcher session, task c027)
+- Done: run pass over all 1,189 windows: 1,034 accepted by rule, 58 declined by rule, 23 declined by the diagnostician (no remedy tried), 74 paused; 55 roots audited; 491 LLM calls
+- Done: wave 1 to 16 groups, 378 tracks fetched md5 checked; cycle stopped 10:18 on master down (from about 01:00)
+- Done: register_v2 job lists (97 register_v2 jobs, worst case $1.19 with the rest); v1 held; remedy hold until the integrity gate (12 records set aside); stuck-task and requeue-once rules with tests (15 passed)
+- Failed: 2-hourly status pusher never pushed (`sleep 7200` hung in a hidden process); replaced by a push inside the cycle
+- Demo: `python staging/c027/tools/counts.py` is local; `python scripts/run_all.py windows` prints the window count
+- Remaining: master up -> cycle (cc7 clear, register_v2 and remaining retracks); integrity gate on main -> rerun paused windows with the diagnostician; tree baseline; fresh demo; report by Thu 26 Nov 20:00
+- Bottlenecks: cluster master (Andrew); integrity gate option A (real-calib)
+
+## 2026-11-21 (build account, session real-calib, inbox items 24-25)
+- Done: option A integrity gate: `checker/checks.py` `relative_integrity`; k from 9 freeze v4 repaired/base pairs: inversions 1.5, gap ratio 1.5, lateral 3.0 (`config/integrity_relative_k.yaml`); 8 integrity tests pass; committed before any real remedied track was scored
+- Done: check on 44 c027 register_frames v1 tracks vs their base: batch 1 1 of 7 pass, batch 2 16 of 37; flagged 0711_c5__w6-8 fails (inversions ratio 200)
+- Failed: R1 job not submitted; cluster master check failed 10:23
+- Demo: `python scripts/integrity_thresholds.py relative --cache <freeze v4 cache>` -> k 1.5, 1.5, 3.0
+- Remaining: R1 sbatch when the master is open; flagged window v2 through the gate; R5 with compound's rod job kind
+- Bottlenecks: Andrew (cluster master); compound (rod job kind on main)
+
+## 2026-11-22 (build account, session compound)
+- Done: c029 label runs on the cluster complete: 1,307 fetched over 3 arrays (7418923, 7845308, 7852409), 5 runs failed in every submit (tracker errors), cluster CPU; storage link reset and master down on 21 Nov, resumed 22 Nov
+- Done: c029 labels before any method run (a9445d2): 24 rods, accept_repaired 4 (focus_drift), decline 20; all-decline 20 of 24
+- Done: merged main (option A integrity gate in Slice.apply_remedy, register_v2); suite 460 passed, 3 skipped
+- Done: c029 rule methods: 47 of 48 runs, 1 paused (3-step state submitted, array 7853647); deterministic 47 of 47. LLM methods started 17:15 (144 runs planned, cap 450)
+- Demo: `python scripts/synth/heldout_compound.py labels` prints the label table
+- Remaining: fetch paused states and rerun paused runs; LLM methods to the end; `eval` (scores), README `results/2026-11-18_heldout_compound/`, decisions
+- Bottlenecks: none
+
+## 2026-11-22 (build account, session compound, evening)
+- Done: c029 LLM methods complete: diagnostician and single agent, 3 repeats, 144 runs (7596bfc and later); 9 runs ended by the account session limit set aside; runner restarted twice (session limit 18:34, dirty tree 20:14)
+- Done: c029 remedy tree 48 of 48 (paused drift_jitter s41 redone after its 3-step state was fetched); rule second runs identical 48 of 48
+- Done: c029 eval and README `results/2026-11-18_heldout_compound/README.md`: balanced accuracy tree 0.70, diagnostician 0.47, single agent 0.06, script 0.00, all-decline 0.50; 153 of 450 agent runs; 1,031 `claude -p` calls
+- Done: flicker note (inbox 10 step 1): not a generator bug; tracker matches raw intensity
+- Done: c029b proposal (bd3c2ce), MILD renderer entries with tests (18 passed), `heldout_supplement.py`, `compound_queue.py --set c029b` (19 tests passed); 96 renders on the VM; unremedied array 7872119 submitted (96 runs, worst case $1.15)
+- Demo: `python scripts/synth/heldout_compound.py eval` writes `table_metrics.md` for c029
+- Remaining: c029b remedied array, labels and selection committed; c029b methods (cap 150); supplement README by Thu 26 Nov 20:00
+- Bottlenecks: cluster connection master (Andrew) for the c029b label arrays
+
+## 2026-11-22 (build account, session real-calib, inbox item 26)
+- Done: merged origin/main (f12675c); own cluster work, code and stage folders for c031 (config git-ignored)
+- Done: R5 `scripts/synth/register_v2_regression.py`: 6 freeze v4 register rods and moved copies re-rendered (truth equal within 1e-12), 12 tracker runs in one cluster array (7840638) through `scripts/rod_jobs.py`, 12 fetched, 0 failed, worst case $0.144
+- Result: v1 repairs 6 of 6, register_v2 3 of 6; v2 closure lower on all 6 (0.04-0.22 px/h), v2 rigid invariance higher on all 6 and over 2.0 %/h on 3 (2.72, 2.75, 3.88); all 12 good against truth; all v2 plausible; option A gate passes all 12
+- Done: R1 job submitted (7841039, root 0711_c5 staged in the c031 stage folder, 10.7 GB); running at 14:45
+- Demo: `python scripts/synth/register_v2_regression.py report` -> the table in `results/2026-11-20_registration_fix/regression.md`
+- Remaining: fetch R1; clear the staged root after the output is md5-checked on storage; flagged window v2 through the gate; decisions; ready to merge
+- Bottlenecks: Andrew (R5 result: v2 vs v1 on rigid invariance); dispatcher (flagged window v2 track)
+
+## 2026-11-22 (build account, session real-calib, inbox item 27)
+- Done: merged origin/main (49bc3c1); R1 job 7841039 COMPLETED, output fetched (md5 equal on cluster, storage, VM)
+- Result R1: v1's 9.23 deg is the sum of 79 pair rotations (mean 0.117 deg, largest 1.0 deg, pair ECC min 0.967); direct-to-frame-0 fit erratic on frames 1-20 (up to 6.0 deg), ECC fails on 59 of 79 frames, plausible false
+- Done: staged root 0711_c5 deleted on the cluster (5.3 GB) after the md5 check, logged in DELETED.log
+- Done: R5 README states the known limit (Andrew keeps register_v2); decisions
+- Tests: 35 passed (integrity, executors, check_after_fix, record tests)
+- Demo: `results/2026-11-20_registration_fix/README.md` sections R1 and R5
+- Remaining: flagged window register_v2 track through the option A gate when dispatcher has fetched it; then ready to merge
+- Bottlenecks: dispatcher (register_v2 retracks in its c027 cycle)
+
+## 2026-11-22 (build account, session real-calib, inbox item 27, end)
+- Done: flagged window 0711_c5__w6-8 register_v2 track (dispatcher c027, job 7859132 task 4, md5 ac89fc29 at fetch and here) through the option A gate: inversions ratio 414.3, gap ratio 6.85, lateral 79.5, plausible no (6.02 deg over 2 deg): fail. v1: 199.8, 3.65, 14.9: fail. `results/2026-11-20_registration_fix/flagged_window_gate.json`
+- Demo: `python scripts/integrity_thresholds.py pairs --pairs <csv> --out <json>` -> per-pair ratios and gate; README section "Integrity gate, option A"
+- Remaining: none for c031; ready to merge
+- Bottlenecks: none
+
+## 2026-11-22 (build account, session real-calib, inbox item 29)
+- Done: c032 VM supervisor, build and test only: `scripts/ops/supervisor.ps1`, `scripts/ops/register_detached.ps1`, `scripts/ops/install_supervisor.ps1` (not run); `tests/test_supervisor.py` 12 passed in 86 s (fake clock, fake process table, fake memory, stub agents.ps1, temporary bare origin); `tests/test_ops.py`, `tests/test_board.py` 18 passed
+- Demo: `powershell -File scripts/ops/supervisor.ps1 -Once` -> one heartbeat line on `ops/heartbeat`, e.g. `2026-11-22 22:00 free=8.0GB dispatcher=exited real-calib=exited,pending:inbox compound=exited start=real-calib dead=none`
+- Remaining: switch-over after the c027 cut-off (Thu 26 Nov 12:00) on a planning inbox item
+- Bottlenecks: none
+
+## 2026-11-23 (build account, session audit)
+- Done: c033 independent audit per spec 2026-11-23_audit, sections 1-7, read-only; `results/2026-11-23_audit/README.md`, `findings.csv`, `s1_rules.md` to `s7_repro.md`, scripts in `scripts/`
+- Done: 62 findings: 5 blocker, 12 major, 45 minor. Blockers are wording and counts in Lab reports 2 and 3 (S3-5, S6-2, S6-3, S6-4, S6-9)
+- Done: all recomputable tables in integrated run, held-out compound (and supplement), auditor check, registration fix and freeze v4 match their READMEs; spend peak $8.51 of $15; no secrets, no lab-server deletes, no lab-server jobs after 2026-11-04
+- Demo: `python results/2026-11-23_audit/scripts/merge_findings.py` (run inside that folder) prints counts by section and severity and rewrites `findings.csv`
+- Remaining: Andrew reviews findings; planning account turns accepted ones into fixes
+- Bottlenecks: history-level findings S1-1, S1-2, S1-5 need Andrew's decision before the repo goes public
+
+## 2026-11-23 (build account, session compound)
+- Done: c029b labels and selected 20 committed (701442d): 48 labelled clean 7, repaired 19, decline 22; selected 4/10/6
+- Done: c029b rule methods: script 20 of 20, remedy tree 19 of 20 (1 paused, third state st1_r28 in array 7919315)
+- Done: c029b LLM runner stopped 04:57 on the account usage limit (2 runs set aside), restarted 06:53
+- Done: inbox 12: c029b missing-state runs set aside in `runs/missing_state/`, redone once cached (ba032f6; test_heldout_supplement 22 passed with render tests); c029 README gives metrics with and without its 3 such runs (679a3e9)
+- Done: arrays 7908864, 7908996 fetched (4 of 4); array 7919315 submitted (2 runs, worst case $0.024)
+- Demo: `python scripts/synth/heldout_supplement.py eval` writes `supplement/table_metrics.md` once all runs exist
+- Remaining: finish c029b LLM runs (about 24 left); fetch 7919315, rerun remedy tree; eval; supplement README by Thu 26 Nov 20:00
+- Bottlenecks: cluster connection master (Andrew) for array 7919315
+
+## 2026-11-23 (build account, session compound, morning)
+- Done: c029b LLM runs complete: diagnostician 60 of 60, single agent 60 of 60, 0 harness errors; runner ended 07:11 (715ec33)
+- Done: array 7919315 fetched (2 of 2); remedy tree low_texture_fast_mild s60 paused on a fourth state (st1_r21_mask); array 7925321 submitted 07:49 (2 runs, worst case $0.024)
+- Done: detached loop `staging/c029b_tail.ps1` (git-ignored) fetches, reruns `rules`, submits a further paused state if needed (max 3)
+- Demo: `python scripts/synth/heldout_supplement.py eval` writes `supplement/table_metrics.md` (19 of 20 remedy-tree runs so far; not committed)
+- Remaining: fetch 7925321, last remedy-tree run, eval, supplement README by Thu 26 Nov 20:00
+- Bottlenecks: cluster queue for array 7925321; connection master (Andrew)
+
+## 2026-11-23 (build account, session compound, late morning)
+- Done: array 7925321 fetched 09:53; remedy tree low_texture_fast_mild s60 written, second run identical; remedy tree 20 of 20 (rule second runs identical 40 of 40)
+- Done: c029b eval, 20 rods (clean 4, repaired 10, decline 6): overall accuracy remedy tree 0.75, diagnostician 0.48 (0.45-0.50), single agent 0.35 (0.30-0.40), script 0.30, all-decline 0.30; balanced 0.77 / 0.60 / 0.43 / 0.40 / 0.33
+- Done: `results/2026-11-18_heldout_compound/supplement/README.md`; 120 scored agent runs plus 4 set aside, 124 of 150; `claude -p` calls 285 and 394; task c029b done
+- Demo: `python scripts/synth/heldout_supplement.py eval` prints the c029b metrics table above
+- Remaining: none on c029/c029b/c030; wait for inbox
+- Bottlenecks: none
+
+## 2026-11-23 (build account, session compound, task c037)
+- Done: dated correction blocks (c033 audit, 2026-11-23) appended to `docs/reports/2026-11-01_lab-report-2.md` (10 items) and `docs/reports/2026-11-15_lab-report-3.md` (8 items); original text unchanged (2f33bd6)
+- Done: `docs/reports/corrections_for_lab_report_4.md`: 17 rows for submitted reports, 3 findings not in a block (decisions :159, README S6-11, S6-12), S5-1 cap-unit disclosure (c029 153 of 450 runs, 1,031 calls; c030 90 of 150 runs, 382 calls) (c72e231)
+- Demo: `tail -14 docs/reports/2026-11-01_lab-report-2.md` prints the LR2 correction block
+- Remaining: merge `wip/report-corrections`; Andrew: S6-8 (keep or drop the base-net figure), decisions :159 ratio, README S6-11/S6-12, S6-1 draft note
+- Bottlenecks: none. No runs; pytest not run (no runs in this item)
+
+## 2026-11-23 (build account, dispatcher session, task c027)
+- Done: tree rounds (B4) ended 05:48 after 8 rounds; the 2 jobs of 0708_m1__w10-12 failed twice and were not requeued
+- Done: `run_all.py --roots` for the B5 demo, with a test (57044f4)
+- Done: B5 demo of 0708_c4 started 06:47: root staged (5,347 MB) to a new cluster folder; GPU job 7918920 (worst case $0.252; ledger $8.50 of $15)
+- Done: tree reruns the 38 c026-reached windows with register_v2 and the integrity gate (3c43f44); first pass 7 accept, 27 decline, 3 paused
+- Done: report drops host folders from cluster error lines; draft tables, windows.csv, failure modes, example traces in `results/2026-11-18_integrated_run/`
+- Demo: `python scripts/run_all.py report --run staging/c027/run --tree staging/c027/tree --out results/2026-11-18_integrated_run` writes tables.md: integrated 1034 accepted, 2 accepted after repair, 85 declined by agent; tree 12 accepted after repair, 78 declined
+- Remaining: demo collect, agents and auditor on 0708_c4, compare with the c027 run; tree rescore rounds; results README (B9) by Thu 26 Nov 20:00
+- Bottlenecks: none
+
+## 2026-11-23 (build account, dispatcher, session 08:00)
+- Done: B5 demo of 0708_c4 finished: GPU job collected 07:17 (12 tracks, md5 checked); agents and auditor 07:19-07:23, 22 LLM calls
+- Done: demo vs cached run: same outcome 12 of 12 windows, closure equal, same auditor flag (r07 summary outlier); wall time staging 2.6 min, cluster job 27.8 min, fetch 0.1 min, agents 3.5 min
+- Done: `run_all.py report --demo` writes demo.md, with a test (2354ee4); suite 451 passed, 3 skipped, 2 failed (test_board, old c032 file on this branch; fixed on main)
+- Done: tree rescore rounds ended 07:20: 3 windows stay paused (0708_m1, 0714_c9, 0727_cc6, all 10-12 h; retracks failed twice)
+- Done: results README for c027 (B7-B9)
+- Demo: `python scripts/run_all.py report --run staging/c027/run --tree staging/c027/tree --out results/2026-11-18_integrated_run --demo staging/c027/demo --roots 0708_c4` prints `demo: same outcome 12 of 12 windows`
+- Remaining: at Thu 26 Nov 12:00 `run_all.py audit --final-now` for 0708_m9, 0721_m5, 0727_cc7, rerun report, status ready to merge
+- Bottlenecks: none; waiting for the cut-off
+
+## 2026-11-23 (build account, dispatcher, session 13:10)
+- Done: inbox 60: `run_all.py audit --out staging/c027/run --final-now --llm-cap 1300` (detached, 13:10-13:12): 0708_m9 and 0721_m5 audited over 11 of 12 windows each, 4 LLM calls each; 0727_cc7 not audited (both windows paused, no final window)
+- Done: report rerun: auditor 101 runs, 447 calls; all traces 1,015 calls of 1,300; auditor flags 245 (was 240); report line names the cap raise
+- Done: results README: audit command, final-now line, known limits updated
+- Done: suite 485 passed, 3 skipped, 2 failed (test_board: `tasks/c033-audit.md` host field from main does not parse)
+- Demo: `python scripts/run_all.py report --run staging/c027/run --tree staging/c027/tree --out results/2026-11-18_integrated_run --demo staging/c027/demo --roots 0708_c4` writes tables.md with `Auditor: 101 runs, 447 calls`
+- Remaining: planning merges wip/dispatcher; idle after that
+- Bottlenecks: none
+
+## 2026-11-23 (build account, dispatcher, session 16:40)
+- Done: inbox 61, task c036 on `wip/audit-fixes` (from origin/main 8da5056)
+- Done: S1-3, S1-4: `scripts/mask_bio.py --apply` masked real-root biology values in 61 tracked files; report masker covers `strain_rate`; `tests/test_no_real_bio_values.py` (1b6074c)
+- Done: S2-1: integrity gate fails frames with < 3 centre points (`integrity_lost_frames`), measures order and gaps across lost points, fails NaN values; 5 tests (97846cf). Impact over 2,819 cached remedied tracks (c027, c029, c029b, freeze v4): 2 change, both c027 0721_c3__w2-4 tree steps, fail -> pass; outcome unchanged (closure 151 px/h still fails)
+- Done: S3-1: real frame_quality reference from 23 in-rule windows (texture median 0.0641, focus median 0.0285); 2 of 102 scored frame values lie between old and new median (20e5af3)
+- Done: S6-3, S7-1, S7-2: 2 READMEs, full run_batch commands, real-subset commands read `staging/c019/real_subset_runs/` and write with `--out`; rerun reproduces committed files (ccd1d56)
+- Done: suite 506 passed, 3 skipped
+- Demo: `python scripts/mask_bio.py` prints `0 files with values`; results in `results/2026-11-23_audit_fixes/README.md`
+- Remaining: planning merges wip/audit-fixes; Andrew rules on the masked proposal line
+- Bottlenecks: none
+
+## 2026-11-23 (build account, dispatcher, session 22:15)
+- Done: inbox 62 part 1: `scripts/mask_bio.py` reviewed exemption list (file, exact phrase, decision date); flank-difference range in `docs/proposals/2026-10-23_real-midline-smoothing.md` unmasked as a check value; 2 tests (exemption matches exactly one place; covers only its phrase in its file); suite 508 passed, 3 skipped
+- Done: inbox 62 part 2 / 63: new archive folder created on the lab server (mkdir only; location in private/); 4 tars and MD5SUMS copied over one ssh connection; `md5sum -c` on the server: 4 of 4 OK; no delete or rename
+  - real_subset_035e8fc.tar 8f8d1f269da5d3ab90f0f3c3be6a6087; real_subset_2ea98bd.tar 1c7c1671577ca40d2b8302f8fa801e3a; real_subset_97f2eb0.tar fdcffd795d2be52b0bdc174ca6f6f0c5; real_subset_runs_vm.tar cfc5c6b7c87bc01697283e383949a8ac
+- Demo: `python scripts/board.py` shows c036 in review (ready to merge)
+- Remaining: planning merges wip/audit-fixes; history rewrite (planning/Andrew)
+- Bottlenecks: none
+
+## 2026-11-23 (build account, session real-calib, inbox item 30)
+- Done: proposal `docs/proposals/2026-11-23_zone-checks.md` before any run (e385ae2); amended before any v4 or real record: plateau tip speed along the midline (f5cc997)
+- Done: `checker/zone_checks.py` (plateau, particle path), `tests/test_zone_checks.py` 10 passed; `scripts/zone_checks.py`
+- Done: synthetic, freeze v4 seeds 26-28: thresholds from 18 clean base tracks committed before the real run (3cf728b): plateau_regr 8.5 %/h, plateau_speed 0.018, pp_rms_rel 0.0044, pp_max_rel 0.0063
+- Done: particle path flags 15 of 15 at every shift (-60 to +60 px); plateau 0 of 15 at every shift; false alarms 0 of 18 clean, 0 of 9 repaired
+- Done: real, 1,189 c027 windows from the cache (1,186 computed, 3 paused without a track): either check flags 1,034 of 1,034 accepted base tracks; pp_rms_rel median 0.030 (7x the threshold). Largest residuals are a common offset: change of the first chain point's distance from the midline tip (corr -1.00); over 15 px on 143 of 1,127. No outcome changed
+- Tests: 487 passed, 3 skipped without test_board.py, 198 s; test_board.py 8 passed, 2 failed on main's c033-audit.md host field (comma inside parentheses), not this branch
+- Demo: `python scripts/zone_checks.py thresholds` -> same thresholds; writes `results/2026-11-23_zone_checks/synthetic.md`
+- Remaining: merge; a real threshold only with a real reference set and Andrew's approval
+- Bottlenecks: none
+- Done (inbox 31): on-record shift confirmed as the fault set (amendment 6810f3a withdrawn); README limit added: fault model is an arc-length offset of the profile, not a zone misplaced by another tracker error. Main merged (b22e799; conflict markers removed in the next commit). No run, no cluster job
+
+## 2026-11-23 (build account, session real-calib, inbox item 32, c035)
+- Done: proposal `docs/proposals/2026-11-23_zone-reference.md` before the draw (bcf0733): seed 20261123, strata 5/4/5/5/5 by condition, one window per root, threshold rule on clean windows, step 1 stop rule
+- Done: residual split in `checker/zone_checks.py` (`pp_common_*`, `pp_shape_*`); synthetic re-run (b3e4e90): shape flags 15 of 15 at every shift -60 to +60 px, 0 of 18 clean, 0 of 9 repaired (synthetic shape threshold 0.0019; shifted 0.045-0.18). c034 values reproduced 117 of 117
+- Done: 24 accepted c027 windows drawn (`results/2026-11-23_zone_reference/sample.csv`)
+- Done: 24 overlays in staging (not pushed), 3 frames per window plus tip-region zoom; frames read from storage read-only and deleted after use (ee01809)
+- Tests: 502 passed, 3 skipped (full suite, 202 s)
+- Demo: `python scripts/zone_reference.py synthetic --cache <freeze v4 track cache>` -> writes `results/2026-11-23_zone_reference/synthetic.md`, stop rule met
+- Remaining: Andrew's labels; thresholds (Andrew approves); apply to all c027 windows; README, decisions; ready to merge by Fri 27 Nov 12:00
+- Bottlenecks: labels, on Andrew
+
+## 2026-11-23 (build account, session real-calib, inbox item 33, c035)
+- Done: extension rule committed in the proposal before the draw (c452959): 126 more, seed 20261124, largest-remainder strata 45/5/36/33/7, at most 2 windows per root
+- Done: `scripts/zone_reference.py extend`, `append_labels`; tests `tests/test_zone_reference.py` 6 passed
+- Done: refactored draw reproduces the first 24 windows exactly; extension drawn, 150 windows (b7d30ac)
+- Running: overlays for windows 25-150, detached job, one window at a time, raw frames deleted after use
+- Remaining: Andrew labels 25-150; thresholds on all 150 (fewer than 30 clean: say so first); apply; README
+- Bottlenecks: none until the overlays are done
+- Done: overlays for windows 25-150 (detached job): 150 of 150 made, none failed, raw frames deleted; index and labels.csv hold 150 rows, first 24 labels kept (21 clean, 3 not clean)
+- Demo: `python scripts/ops/label_server.py <worktree>/staging/c035_overlays` serves the 150 overlays for labelling at http://127.0.0.1:8765
+- Bottlenecks: Andrew labels windows 25-150; thresholds wait for that
+
+## 2026-11-23 (build account, session real-calib, c035 step 5)
+- Done: Andrew's labels read: 150 windows, 130 clean, 20 not clean
+- Done: `scripts/zone_reference.py thresholds`; `tests/test_zone_reference.py` 7 passed, with `tests/test_zone_checks.py` 19 passed (83752a4)
+- Done: thresholds by the proposal rule: `pp_shape_rel` 0.14, `pp_common_rel` 0.5; reference set: shape 0 of 130 clean and 1 of 20 not clean over; common 1 of 130 clean and 0 of 20 not clean over
+- Done: synthetic at shape 0.14 (information): +-60 px 15 of 15, +-30 and +-15 px 0 of 15, clean 0 of 15, repaired 0 of 9
+- Demo: `python scripts/zone_reference.py thresholds --cache <c027 track cache>` -> prints the two thresholds; writes `results/2026-11-23_zone_reference/thresholds.md`, `reference.csv`
+- Remaining: Andrew approves; config file; step 6 apply to 1,189 c027 windows; README, decisions; ready to merge by Fri 27 Nov 12:00
+- Bottlenecks: threshold approval, on Andrew
+
+## 2026-11-23 (build account, session real-calib, c035 steps 6-7, inbox 34)
+- Done: thresholds approved by Andrew written to `config/zone_reference_thresholds.yaml`; `scripts/zone_reference.py apply`, `curve`; `particle_path(slide_px=...)` injection; tests `tests/test_zone_reference.py` 9 passed, `tests/test_zone_checks.py` 12 passed (1a023ff)
+- Done: curve sizes committed in README before the run (1a023ff); run 47 s
+- Done: step 6 on 1,189 c027 windows (1,191 tracks, 3 not cached), 42 s: accepted base 8 of 1,034 flagged (shape 3, common 5); declined by agent 11 of 85
+- Done: detection curve, 130 clean windows: false alarms shape 0, common 1; shape caught 2 of 130 at 15-30 px, 10 at 60 px, 101 at 90 px; common caught 90 of 130 at 4 patch spacings toward the tip, 11 away; no size caught in 90 % of windows in both directions
+- Demo: `python scripts/zone_reference.py curve --cache <c027 track cache>` -> writes `results/2026-11-23_zone_reference/curve.md`
+- Remaining: merge; gating of the zone checks is future work
+- Bottlenecks: none
+
+## 2026-12-07 (build account, session bio-result)
+- Done: spec 2026-12-07_drought-strain-rate (c038). Proposal `docs/proposals/2026-12-07_drought-strain-rate.md` before any fit (6db3068)
+- Done: `scripts/bio/drought_strain_rate.py` (fit, stats, figure) and `tests/test_drought_strain_rate.py`, 5 passed. 1,130 cached c027 tracks fitted on VM CPU in about 2 min; no fetch, no tracking, no LLM call, no cluster spend
+- Done: sets A 1,036 windows (14 failed fits), B 1,128 (28), C 92 (14); left out 58 declined by rule, 3 with no base track
+- Done: primary, drought mannitol minus control, peak strain-rate position c: A −123 µm [−170, −75] (29, 26 roots); B −117 µm [−165, −70]. Secondary and recovery in `results/2026-12-07_drought_strain_rate/README.md`
+- Done: figure (Bokeh) PNG 1050 px wide, HTML, plotted CSVs and script in `results/2026-12-07_drought_strain_rate/figure/`
+- Done: CLAUDE.md rules on biology values and paper scope; `scripts/mask_bio.py` OUT_OF_SCOPE and test; decisions entries
+- Demo: `python scripts/bio/drought_strain_rate.py stats --cache <c027 track cache>` rewrites the tables from the cached fits and prints the set counts
+- Remaining: SVG export where a browser driver runs; recovery medium-change time from Andrew
+- Bottlenecks: SVG export (browser driver on the VM; Andrew); medium-change time (Andrew)
