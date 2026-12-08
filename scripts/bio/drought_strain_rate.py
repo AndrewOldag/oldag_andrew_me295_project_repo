@@ -176,7 +176,10 @@ def _fit_profile(least_squares, s, v):
 def fit_track(path):
     from measure import info
     from measure.record import from_tracker_npz
-    p = info.velocity_profile(from_tracker_npz(path))
+    try:
+        p = info.velocity_profile(from_tracker_npz(path))
+    except ValueError:                  # no finite strain rate on the track: no profile, a failed fit (< 5 points)
+        return fit_profile([], [])
     v = [np.nan if x is None else x for x in p["velocity_um_per_h"]]
     return fit_profile(p["s_um"], v)
 
@@ -355,20 +358,20 @@ def stop_rules(wr, cmp_rows):
 def tables(path, wr, left, cmp_rows):
     L = ["# Tables (written by scripts/bio/drought_strain_rate.py stats)", ""]
     L += ["## Windows per set and condition (fit ok / all)", "",
-          "| condition | A | B | C |", "| :-- | --: | --: | --: |"]
-    conds = sorted({r["condition"] for r in wr})
+          "| trials | condition | A | B | C |", "| :-- | :-- | --: | --: | --: |"]
+    conds = sorted({(r["experiment_type"], r["condition"]) for r in wr})
     for c in conds:
         cells = []
         for st in "ABC":
-            s = [r for r in wr if r["set"] == st and r["condition"] == c]
+            s = [r for r in wr if r["set"] == st and (r["experiment_type"], r["condition"]) == c]
             cells.append(f"{sum(r['fit_ok'] for r in s)} / {len(s)}")
-        L.append(f"| {c} | " + " | ".join(cells) + " |")
+        L.append(f"| {c[0]} | {c[1]} | " + " | ".join(cells) + " |")
     L += ["", "## Roots per set and condition (with at least one successful fit)", "",
-          "| condition | A | B | C |", "| :-- | --: | --: | --: |"]
+          "| trials | condition | A | B | C |", "| :-- | :-- | --: | --: | --: |"]
     for c in conds:
-        cells = [str(len({r["root"] for r in wr if r["set"] == st and r["condition"] == c and r["fit_ok"]}))
-                 for st in "ABC"]
-        L.append(f"| {c} | " + " | ".join(cells) + " |")
+        cells = [str(len({r["root"] for r in wr if r["set"] == st and (r["experiment_type"], r["condition"]) == c
+                          and r["fit_ok"]})) for st in "ABC"]
+        L.append(f"| {c[0]} | {c[1]} | " + " | ".join(cells) + " |")
     L += ["", "## Failed fits by reason", "", "| set | reason | windows |", "| :-- | :-- | --: |"]
     for (st, why), n in sorted(Counter((r["set"], r["fail"]) for r in wr if not r["fit_ok"]).items()):
         L.append(f"| {st} | {why} | {n} |")
