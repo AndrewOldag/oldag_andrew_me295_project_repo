@@ -1,0 +1,49 @@
+comparison,set,param,unit,treated,reference,n_roots_treated,n_roots_reference,n_windows_treated,n_windows_reference,n_failed_treated,n_failed_reference,mean_treated,mean_reference,diff,lo,hi
+drought,A,c,um,mannitol,control,29,26,292,272,4,0,587.078,709.625,-122.547,-169.999,-75.4075
+drought,A,peak,%/h,mannitol,control,29,26,292,272,4,0,28.4319,32.985,-4.5531,-7.02882,-2.03243
+drought,A,a,um/h,mannitol,control,29,26,292,272,4,0,143.006,220.397,-77.392,-107.94,-46.4666
+drought,A,zone,um,mannitol,control,29,26,292,272,4,0,132.751,167.705,-34.9541,-57.3893,-9.01159
+drought,B,c,um,mannitol,control,29,26,322,293,8,4,590.741,707.999,-117.258,-165.225,-69.4804
+drought,B,peak,%/h,mannitol,control,29,26,322,293,8,4,27.9023,33.0015,-5.09919,-7.53569,-2.5833
+drought,B,a,um/h,mannitol,control,29,26,322,293,8,4,142.8,224.128,-81.3283,-110.54,-51.2144
+drought,B,zone,um,mannitol,control,29,26,322,293,8,4,137.648,172.661,-35.013,-59.1776,-8.96624
+drought,C,c,um,mannitol,control,14,10,30,21,4,4,617.15,774.76,-157.61,-329.591,42.2147
+drought,C,peak,%/h,mannitol,control,14,10,30,21,4,4,23.0165,35.177,-12.1605,-17.4756,-6.56382
+drought,C,a,um/h,mannitol,control,14,10,30,21,4,4,140.551,309.999,-169.448,-222.536,-119.088
+drought,C,zone,um,mannitol,control,14,10,30,21,4,4,183.49,244.076,-60.5866,-124.177,-3.67715
+recovery_0727_mtc,A,c,um,mannitol then control,control then control,13,6,146,42,0,0,654.335,910.287,-255.952,-328.701,-175.87
+recovery_0727_mtc,A,peak,%/h,mannitol then control,control then control,13,6,146,42,0,0,27.4817,35.0615,-7.57978,-9.28928,-5.95083
+recovery_0727_mtc,A,a,um/h,mannitol then control,control then control,13,6,146,42,0,0,171.697,282.295,-110.597,-153.844,-65.6901
+recovery_0727_mtc,A,zone,um,mannitol then control,control then control,13,6,146,42,0,0,159.165,204.4,-45.2344,-74.1703,-14.5427
+recovery_0727_mtc,B,c,um,mannitol then control,control then control,13,6,152,48,0,0,658.052,886.457,-228.404,-305.414,-151.346
+recovery_0727_mtc,B,peak,%/h,mannitol then control,control then control,13,6,152,48,0,0,27.2654,34.885,-7.61957,-9.12412,-6.22116
+recovery_0727_mtc,B,a,um/h,mannitol then control,control then control,13,6,152,48,0,0,171.661,280.75,-109.089,-154.807,-62.3232
+recovery_0727_mtc,B,zone,um,mannitol then control,control then control,13,6,152,48,0,0,161.503,207.825,-46.3222,-80.9045,-11.1754
+recovery_0727_mtc,C,c,um,mannitol then control,control then control,5,3,6,6,0,0,819.386,689.897,129.489,-187.424,585.644
+recovery_0727_mtc,C,peak,%/h,mannitol then control,control then control,5,3,6,6,0,0,21.8115,32.9191,-11.1076,-19.4248,-3.64148
+recovery_0727_mtc,C,a,um/h,mannitol then control,control then control,5,3,6,6,0,0,180.368,251.453,-71.0851,-184.967,27.0187
+recovery_0727_mtc,C,zone,um,mannitol then control,control then control,5,3,6,6,0,0,228.277,227.375,0.901784,-158.527,120.604
+recovery_0727_mtm,A,c,um,mannitol then mannitol,control then control,5,6,61,42,10,0,696.774,910.287,-213.513,-288.205,-132.373
+recovery_0727_mtm,A,peak,%/h,mannitol then mannitol,control then control,5,6,61,42,10,0,25.4663,35.0615,-9.59527,-11.306,-7.92756
+recovery_0727_mtm,A,a,um/h,mannitol then mannitol,control then control,5,6,61,42,10,0,159.804,282.295,-122.491,-165.685,-77.842
+recovery_0727_mtm,A,zone,um,mannitol then mannitol,control then control,5,6,61,42,10,0,157.791,204.4,-46.6088,-73.2711,-18.0451
+recovery_0727_mtm,B,c,um,mannitol then mannitol,control then control,5,6,68,48,12,0,682.899,886.457,-203.557,-282.998,-123.437
+recovery_0727_mtm,B,peak,%/h,mannitol then mannitol,control then control,5,6,68,48,12,0,24.9088,34.885,-9.97615,-11.3871,-8.72982
+recovery_0727_mtm,B,a,um/h,mannitol then mannitol,control then control,5,6,68,48,12,0,159.557,280.75,-121.193,-166.529,-74.4899
+recovery_0727_mtm,B,zone,um,mannitol then mannitol,control then control,5,6,68,48,12,0,165.008,207.825,-42.8178,-76.7671,-8.74367
+recovery_0727_mtm,C,c,um,mannitol then mannitol,control then control,3,3,7,6,2,0,548.071,689.897,-141.826,-197.945,-87.9486
+recovery_0727_mtm,C,peak,%/h,mannitol then mannitol,control then control,3,3,7,6,2,0,20.7958,32.9191,-12.1233,-14.878,-8.63598
+recovery_0727_mtm,C,a,um/h,mannitol then mannitol,control then control,3,3,7,6,2,0,153.464,251.453,-97.9892,-197.702,-22.3928
+recovery_0727_mtm,C,zone,um,mannitol then mannitol,control then control,3,3,7,6,2,0,215.278,227.375,-12.0969,-170.73,108.483
+recovery_0721_mtc,A,c,um,mannitol then control,control,12,9,127,96,0,0,615.713,788.592,-172.879,-236.183,-100.204
+recovery_0721_mtc,A,peak,%/h,mannitol then control,control,12,9,127,96,0,0,28.0458,35.6957,-7.64988,-9.40794,-5.8855
+recovery_0721_mtc,A,a,um/h,mannitol then control,control,12,9,127,96,0,0,156.968,256.221,-99.2531,-129.71,-66.2536
+recovery_0721_mtc,A,zone,um,mannitol then control,control,12,9,127,96,0,0,138.859,180.9,-42.0412,-60.208,-21.6091
+recovery_0721_mtc,B,c,um,mannitol then control,control,12,9,140,105,2,2,618.004,789.852,-171.848,-234.235,-99.6688
+recovery_0721_mtc,B,peak,%/h,mannitol then control,control,12,9,140,105,2,2,27.8994,35.5079,-7.60851,-9.3042,-5.85763
+recovery_0721_mtc,B,a,um/h,mannitol then control,control,12,9,140,105,2,2,160.61,259.213,-98.6026,-130.639,-64.7868
+recovery_0721_mtc,B,zone,um,mannitol then control,control,12,9,140,105,2,2,144.584,185.197,-40.6121,-61.0565,-19.2828
+recovery_0721_mtc,C,c,um,mannitol then control,control,6,4,13,9,2,2,626.204,732.622,-106.417,-253.596,45.8815
+recovery_0721_mtc,C,peak,%/h,mannitol then control,control,6,4,13,9,2,2,26.6303,32.0013,-5.371,-10.4689,-0.39054
+recovery_0721_mtc,C,a,um/h,mannitol then control,control,6,4,13,9,2,2,188.965,262.37,-73.4048,-171.848,12.8292
+recovery_0721_mtc,C,zone,um,mannitol then control,control,6,4,13,9,2,2,196.24,221.291,-25.0507,-122.094,76.4737

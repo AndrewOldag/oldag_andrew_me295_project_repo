@@ -60,3 +60,10 @@ def test_exemption_covers_only_its_phrase_in_its_file():
     assert mask_bio.find_values(text, path) == ["growth zone"]
     assert mask_bio.find_values(phrase, "results/other_real/README.md")
     assert "[masked]" in mask_bio.mask_text(phrase)
+
+
+def test_c038_result_folder_out_of_scope():
+    # biology values may appear there (Andrew, 2026-12-07); earlier real folders stay in scope
+    assert not mask_bio.in_scope("results/2026-12-07_drought_strain_rate/README.md")
+    assert not mask_bio.in_scope("results/2026-12-07_drought_strain_rate/figure/panel_a.csv")
+    assert mask_bio.in_scope("results/2026-11-18_integrated_run/example_traces.md")

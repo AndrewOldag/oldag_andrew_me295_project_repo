@@ -1,7 +1,9 @@
 """Find or mask real-root biology values in tracked files (c033 audit S1-3, S1-4; task c036).
 
-Biology values (strain-rate profile, REGR, growth zone, flank, velocity profile) of real roots are out of course scope
-and stay out of the public repo (Andrew, 2026-10-25). This masks them in place as `[masked]`; check values are kept.
+Biology values (strain-rate profile, REGR, growth zone, flank, velocity profile) of real roots were out of course scope
+and kept out of the public repo (Andrew, 2026-10-25). This masks them in place as `[masked]`; check values are kept.
+From 2026-12-07 (Andrew) they may appear: files masked before stay masked, and `OUT_OF_SCOPE` (the c038 result) is
+never masked.
 
     python scripts/mask_bio.py            # list files and counts, no values
     python scripts/mask_bio.py --apply    # mask in place
@@ -21,6 +23,8 @@ REPO = Path(__file__).resolve().parents[1]
 REAL_DIR = re.compile(r"^results/[^/]*(real|full_batch|batch2|integrated|registration_fix|arange_fix|dispatcher_eval|"
                       r"rigid|closure|midline_fit|autotrace|tracker_timing)")
 EXTRA_FILES = {"docs/proposals/2026-10-23_real-midline-smoothing.md"}
+# biology values allowed (Andrew, 2026-12-07; spec 2026-12-07_drought-strain-rate)
+OUT_OF_SCOPE = re.compile(r"^results/2026-12-07_drought_strain_rate/")
 # numerical differences between two runs of the same track, not values
 SKIP_FILES = {"results/2026-10-25_full_batch_1/cluster_equivalence.json"}
 # reviewed exemptions: (file, exact phrase, decision). Each phrase must occur exactly once in its file
@@ -92,7 +96,8 @@ def find_values(text, path=None):
 
 
 def in_scope(path):
-    return (bool(REAL_DIR.search(path)) or path in EXTRA_FILES) and path not in SKIP_FILES
+    return ((bool(REAL_DIR.search(path)) or path in EXTRA_FILES) and path not in SKIP_FILES
+            and not OUT_OF_SCOPE.search(path))
 
 
 def tracked_files():

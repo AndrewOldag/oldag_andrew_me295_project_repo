@@ -14,6 +14,7 @@ A growing plant root is a slender rod whose material generates its own strain: t
 | Does the LLM auditor catch planted errors? (30 batches, 15 plants, 3 repeats) | 8-9 of 15 caught (rule auditor 15 of 15); misses every wrong-unit plant; fewer false alarms than the rule auditor | `results/2026-11-18_auditor_check/` |
 | Does the dispatcher agent schedule better than a fixed script? | No: equal or 0.5 h slower; the fixed script runs the batches | `results/2026-11-02_dispatcher_eval/` |
 | Can a misplaced growth zone be caught without ground truth? | Particle-path check catches shifts of about 90 px (about 76 µm) on 78 % of real windows, 0 false alarms; smaller shifts pass | `results/2026-11-23_zone_reference/` |
+| Drought strain rate on accepted vs all windows (drought trials, 29 mannitol and 26 control roots) | Peak strain-rate position mannitol minus control: −123 µm [−170, −75] on accepted windows, −117 µm [−165, −70] on all windows; every secondary and recovery difference has the same sign on both sets | `results/2026-12-07_drought_strain_rate/` |
 | Independent audit of the whole project | 62 findings, none against a results table; fixes and corrections merged | `results/2026-11-23_audit/` |
 
 Every results folder has a README with its setup, commands, tables and limits; `results/README.md` lists them all.
@@ -82,6 +83,7 @@ The scored runs need the tracker (private) and, for real windows, the movies (no
 | Integrated run (c027) | `scripts/run_all.py windows/fetch/run/tree/report`, `scripts/retrack_queue.py` | Movies, cluster, c027 cache |
 | Registration fix (c031) | `scripts/remote/register_diag.py`, `scripts/rod_jobs.py` | Cluster |
 | Growth-zone checks (c034, c035) | `scripts/zone_checks.py`, `scripts/zone_reference.py` | v4 and c027 track caches |
+| Drought strain rate (c038) | `scripts/bio/drought_strain_rate.py all` | c027 track cache; Bokeh for the figure |
 | Dispatcher eval (c023), RAG (c024) | `scripts/dispatcher_eval.py`, `scripts/rag.py` | Run caches (git-ignored); read the committed tables otherwise |
 
 ## Data, code and rules not in this repository

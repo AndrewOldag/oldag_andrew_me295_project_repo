@@ -1,0 +1,246 @@
+root,condition,experiment,set,n_windows,c,peak,a,zone
+0708_c10,control,20260708_drought_kinematics,A,8,698.007,36.3547,245.888,175.334
+0708_c11,control,20260708_drought_kinematics,A,9,831.942,36.8086,286.346,196.6
+0708_c2,control,20260708_drought_kinematics,A,12,537.053,35.7804,213.886,154.374
+0708_c4,control,20260708_drought_kinematics,A,10,731.933,32.6568,216.588,166.135
+0708_c5,control,20260708_drought_kinematics,A,12,591.222,35.198,176.741,124.894
+0708_c6,control,20260708_drought_kinematics,A,10,526.385,32.5926,154.767,119.989
+0708_c8,control,20260708_drought_kinematics,A,12,680.932,34.1065,197.784,145.588
+0708_c9,control,20260708_drought_kinematics,A,10,835.723,36.8135,304.848,210.683
+0708_m1,mannitol,20260708_drought_kinematics,A,7,622.277,30.1245,196.014,172.824
+0708_m10,mannitol,20260708_drought_kinematics,A,11,604.266,33.7637,192.595,151.363
+0708_m11,mannitol,20260708_drought_kinematics,A,10,605.254,36.6621,202.519,145.64
+0708_m12,mannitol,20260708_drought_kinematics,A,12,671.807,34.6187,210.961,157.835
+0708_m2,mannitol,20260708_drought_kinematics,A,11,499.426,35.2604,143.665,105.22
+0708_m3,mannitol,20260708_drought_kinematics,A,12,535.555,28.464,120.755,117.653
+0708_m6,mannitol,20260708_drought_kinematics,A,11,659.702,30.9625,211.573,190.764
+0708_m7,mannitol,20260708_drought_kinematics,A,11,720.936,32.1357,343.117,382.543
+0708_m8,mannitol,20260708_drought_kinematics,A,6,535.291,29.9885,153.888,133.563
+0708_m9,mannitol,20260708_drought_kinematics,A,6,529.172,37.8137,148.087,96.5339
+0711_c1,control,20260711_drought_kinematics,A,11,812.896,35.5897,261.815,186.626
+0711_c10,control,20260711_drought_kinematics,A,12,642.898,33.1482,186.908,141.899
+0711_c2,control,20260711_drought_kinematics,A,11,615.774,33.8645,171.09,127.44
+0711_c3,control,20260711_drought_kinematics,A,11,737.36,37.12,267.875,184.125
+0711_c4,control,20260711_drought_kinematics,A,12,731.96,37.8566,252.828,168.176
+0711_c5,control,20260711_drought_kinematics,A,9,691.654,35.7599,205.799,145.57
+0711_c6,control,20260711_drought_kinematics,A,8,655.823,33.3541,158.059,118.755
+0711_c7,control,20260711_drought_kinematics,A,12,672.067,38.0072,241.993,163.465
+0711_c8,control,20260711_drought_kinematics,A,8,914.132,39.7457,391.768,253.262
+0711_m1,mannitol,20260711_drought_kinematics,A,11,574.327,32.0389,127.659,100.077
+0711_m10,mannitol,20260711_drought_kinematics,A,11,533.56,34.9251,150.081,108.423
+0711_m2,mannitol,20260711_drought_kinematics,A,8,488.031,24.1548,77.3149,95.049
+0711_m3,mannitol,20260711_drought_kinematics,A,6,491.736,30.7853,106.489,87.2942
+0711_m4,mannitol,20260711_drought_kinematics,A,11,648.645,29.8495,176.978,161.901
+0711_m6,mannitol,20260711_drought_kinematics,A,8,675.972,32.8233,147.291,112.29
+0711_m7,mannitol,20260711_drought_kinematics,A,12,651.251,30.0198,150.493,131.506
+0711_m9,mannitol,20260711_drought_kinematics,A,12,618.872,29.5982,150.157,136.87
+0714_c10,control,20260714_drought_kinematics,A,12,674.464,29.3501,176.471,149.496
+0714_c11,control,20260714_drought_kinematics,A,10,854.364,29.6789,270.516,231.47
+0714_c12,control,20260714_drought_kinematics,A,12,809.968,30.479,246.96,205.138
+0714_c13,control,20260714_drought_kinematics,A,12,678.852,27.6781,164.02,147.202
+0714_c14,control,20260714_drought_kinematics,A,10,530.237,22.2284,95.1463,107.262
+0714_c4,control,20260714_drought_kinematics,A,11,733.756,27.8883,225.536,191.75
+0714_c5,control,20260714_drought_kinematics,A,10,760.869,29.0982,204.117,175.121
+0714_c6,control,20260714_drought_kinematics,A,11,641.149,27.639,157.46,143.267
+0714_c9,control,20260714_drought_kinematics,A,7,858.83,28.8127,255.124,226.711
+0714_m1,mannitol,20260714_drought_kinematics,A,12,461.163,18.6344,61.5752,89.3141
+0714_m10,mannitol,20260714_drought_kinematics,A,11,534.224,25.2656,106.932,110.955
+0714_m11,mannitol,20260714_drought_kinematics,A,8,750.31,27.8185,166.934,154.03
+0714_m13,mannitol,20260714_drought_kinematics,A,11,582.486,23.9282,101.5,104.652
+0714_m14,mannitol,20260714_drought_kinematics,A,11,517.118,20.1448,85.2039,103.568
+0714_m2,mannitol,20260714_drought_kinematics,A,11,574.442,22.5022,100.801,109.393
+0714_m4,mannitol,20260714_drought_kinematics,A,5,576.565,23.7597,108.782,118.136
+0714_m5,mannitol,20260714_drought_kinematics,A,12,640.371,22.6016,114.713,132.037
+0714_m7,mannitol,20260714_drought_kinematics,A,9,561.394,23.4027,109.056,117.097
+0714_m8,mannitol,20260714_drought_kinematics,A,12,555.601,19.7756,75.1792,106.38
+0714_m9,mannitol,20260714_drought_kinematics,A,10,605.519,22.7026,106.846,116.868
+0721_c1,control,20260721_recovery_kinematics,A,11,646.77,32.9232,183.14,138.881
+0721_c2,control,20260721_recovery_kinematics,A,7,835.343,37.4311,308.943,210.18
+0721_c3,control,20260721_recovery_kinematics,A,11,891.997,38.8356,312.302,200.09
+0721_c4,control,20260721_recovery_kinematics,A,12,920.054,37.0794,301.188,205.27
+0721_c5,control,20260721_recovery_kinematics,A,12,840.398,35.86,266.878,188.319
+0721_c6,control,20260721_recovery_kinematics,A,12,774.519,37.7265,247.088,164.541
+0721_c7,control,20260721_recovery_kinematics,A,11,596.43,34.5152,178.665,131.976
+0721_c8,control,20260721_recovery_kinematics,A,11,835.08,34.3783,264.974,195.781
+0721_c9,control,20260721_recovery_kinematics,A,9,756.737,32.5122,242.814,193.065
+0721_m1,mannitol then control,20260721_recovery_kinematics,A,12,614.92,30.9362,173.093,140.2
+0721_m10,mannitol then control,20260721_recovery_kinematics,A,11,638.193,27.635,147.644,132.177
+0721_m11,mannitol then control,20260721_recovery_kinematics,A,11,628.397,27.2891,151.184,137.14
+0721_m12,mannitol then control,20260721_recovery_kinematics,A,9,618.656,26.2065,174.802,168.713
+0721_m2,mannitol then control,20260721_recovery_kinematics,A,11,654.18,27.9503,169.783,150.308
+0721_m3,mannitol then control,20260721_recovery_kinematics,A,7,543.595,25.3992,113.527,105.858
+0721_m4,mannitol then control,20260721_recovery_kinematics,A,10,591.872,31.5397,168.88,134.719
+0721_m5,mannitol then control,20260721_recovery_kinematics,A,10,635.103,30.1312,170.268,143.401
+0721_m6,mannitol then control,20260721_recovery_kinematics,A,11,621.864,29.073,165.195,143.214
+0721_m7,mannitol then control,20260721_recovery_kinematics,A,11,629.341,27.378,158.1,143.901
+0721_m8,mannitol then control,20260721_recovery_kinematics,A,12,618.836,27.2907,152.63,138.488
+0721_m9,mannitol then control,20260721_recovery_kinematics,A,12,593.606,25.7212,138.514,128.192
+0727_cc1,control then control,20260727_recovery_kinematics,A,5,1002.07,36.4032,350.39,244.597
+0727_cc2,control then control,20260727_recovery_kinematics,A,5,993.434,35.6458,335.154,238.569
+0727_cc3,control then control,20260727_recovery_kinematics,A,10,786.989,34.3665,207.369,153.233
+0727_cc4,control then control,20260727_recovery_kinematics,A,10,783.95,34.2121,221.929,164.402
+0727_cc5,control then control,20260727_recovery_kinematics,A,7,964.566,35.387,310.289,223.29
+0727_cc6,control then control,20260727_recovery_kinematics,A,5,930.714,34.3546,268.638,202.306
+0727_mc1,mannitol then control,20260727_recovery_kinematics,A,12,685.092,25.5228,173.891,175.165
+0727_mc10,mannitol then control,20260727_recovery_kinematics,A,12,687.765,29.8515,190.805,161.137
+0727_mc11,mannitol then control,20260727_recovery_kinematics,A,11,675.835,27.0519,165.714,155.097
+0727_mc13,mannitol then control,20260727_recovery_kinematics,A,12,519.868,26.7328,115.511,108.139
+0727_mc14,mannitol then control,20260727_recovery_kinematics,A,10,663.048,27.5183,179.928,167.143
+0727_mc2,mannitol then control,20260727_recovery_kinematics,A,10,616.986,28.7676,170.868,151.389
+0727_mc3,mannitol then control,20260727_recovery_kinematics,A,11,693.172,28.0625,195.613,176.5
+0727_mc4,mannitol then control,20260727_recovery_kinematics,A,11,638.226,33.3082,197.198,149.796
+0727_mc5,mannitol then control,20260727_recovery_kinematics,A,11,689.192,26.8986,187.651,178.914
+0727_mc6,mannitol then control,20260727_recovery_kinematics,A,10,706.337,20.6074,149.355,184.827
+0727_mc7,mannitol then control,20260727_recovery_kinematics,A,12,653.61,25.1795,162.722,163.487
+0727_mc8,mannitol then control,20260727_recovery_kinematics,A,12,644.958,27.7512,167.028,150.516
+0727_mc9,mannitol then control,20260727_recovery_kinematics,A,12,632.264,30.0105,175.781,147.035
+0727_mm1,mannitol then mannitol,20260727_recovery_kinematics,A,12,696.423,24.656,161.982,162.741
+0727_mm2,mannitol then mannitol,20260727_recovery_kinematics,A,7,718.503,27.8717,171.521,156.13
+0727_mm3,mannitol then mannitol,20260727_recovery_kinematics,A,9,688.085,26.9399,168.608,159.087
+0727_mm4,mannitol then mannitol,20260727_recovery_kinematics,A,12,744.279,25.0573,158.903,159.737
+0727_mm7,mannitol then mannitol,20260727_recovery_kinematics,A,11,636.581,22.8064,138.005,151.259
+0708_c10,control,20260708_drought_kinematics,B,9,700.99,36.8122,258.302,181.453
+0708_c11,control,20260708_drought_kinematics,B,10,843.573,37.4398,297.555,200.449
+0708_c2,control,20260708_drought_kinematics,B,12,537.053,35.7804,213.886,154.374
+0708_c4,control,20260708_drought_kinematics,B,10,731.933,32.6568,216.588,166.135
+0708_c5,control,20260708_drought_kinematics,B,12,591.222,35.198,176.741,124.894
+0708_c6,control,20260708_drought_kinematics,B,12,548.268,33.6553,175.608,130.897
+0708_c8,control,20260708_drought_kinematics,B,12,680.932,34.1065,197.784,145.588
+0708_c9,control,20260708_drought_kinematics,B,12,827.086,36.6378,295.093,204.574
+0708_m1,mannitol,20260708_drought_kinematics,B,12,588.423,29.1077,198.044,188.112
+0708_m10,mannitol,20260708_drought_kinematics,B,11,604.266,33.7637,192.595,151.363
+0708_m11,mannitol,20260708_drought_kinematics,B,12,767.785,33.883,185.047,142.276
+0708_m12,mannitol,20260708_drought_kinematics,B,12,671.807,34.6187,210.961,157.835
+0708_m2,mannitol,20260708_drought_kinematics,B,11,499.426,35.2604,143.665,105.22
+0708_m3,mannitol,20260708_drought_kinematics,B,12,535.555,28.464,120.755,117.653
+0708_m6,mannitol,20260708_drought_kinematics,B,11,659.702,30.9625,211.573,190.764
+0708_m7,mannitol,20260708_drought_kinematics,B,12,722.848,32.3614,334.181,364.952
+0708_m8,mannitol,20260708_drought_kinematics,B,9,456.889,26.8956,153.341,168.125
+0708_m9,mannitol,20260708_drought_kinematics,B,9,679.902,37.9294,159.631,105.343
+0711_c1,control,20260711_drought_kinematics,B,12,819.587,35.9182,277.325,195.85
+0711_c10,control,20260711_drought_kinematics,B,12,642.898,33.1482,186.908,141.899
+0711_c2,control,20260711_drought_kinematics,B,11,615.774,33.8645,171.09,127.44
+0711_c3,control,20260711_drought_kinematics,B,11,737.36,37.12,267.875,184.125
+0711_c4,control,20260711_drought_kinematics,B,12,731.96,37.8566,252.828,168.176
+0711_c5,control,20260711_drought_kinematics,B,11,684.307,34.4393,207.049,157.216
+0711_c6,control,20260711_drought_kinematics,B,8,655.823,33.3541,158.059,118.755
+0711_c7,control,20260711_drought_kinematics,B,12,672.067,38.0072,241.993,163.465
+0711_c8,control,20260711_drought_kinematics,B,9,924.996,39.7054,373.314,241.054
+0711_m1,mannitol,20260711_drought_kinematics,B,11,574.327,32.0389,127.659,100.077
+0711_m10,mannitol,20260711_drought_kinematics,B,12,554.286,33.4264,148.684,116.114
+0711_m2,mannitol,20260711_drought_kinematics,B,9,489.005,24.3857,79.6711,94.9741
+0711_m3,mannitol,20260711_drought_kinematics,B,8,493.069,31.0212,110.454,90.0826
+0711_m4,mannitol,20260711_drought_kinematics,B,12,643.953,29.8056,172.875,157.526
+0711_m6,mannitol,20260711_drought_kinematics,B,10,645.29,29.0339,143.312,146.394
+0711_m7,mannitol,20260711_drought_kinematics,B,12,651.251,30.0198,150.493,131.506
+0711_m9,mannitol,20260711_drought_kinematics,B,12,618.872,29.5982,150.157,136.87
+0714_c10,control,20260714_drought_kinematics,B,12,674.464,29.3501,176.471,149.496
+0714_c11,control,20260714_drought_kinematics,B,10,854.364,29.6789,270.516,231.47
+0714_c12,control,20260714_drought_kinematics,B,12,809.968,30.479,246.96,205.138
+0714_c13,control,20260714_drought_kinematics,B,12,678.852,27.6781,164.02,147.202
+0714_c14,control,20260714_drought_kinematics,B,10,530.237,22.2284,95.1463,107.262
+0714_c4,control,20260714_drought_kinematics,B,11,733.756,27.8883,225.536,191.75
+0714_c5,control,20260714_drought_kinematics,B,12,736.92,29.3117,219.325,191.572
+0714_c6,control,20260714_drought_kinematics,B,12,653.529,27.7697,167.128,151.594
+0714_c9,control,20260714_drought_kinematics,B,11,790.047,27.954,294.24,307.348
+0714_m1,mannitol,20260714_drought_kinematics,B,12,461.163,18.6344,61.5752,89.3141
+0714_m10,mannitol,20260714_drought_kinematics,B,12,520.984,24.4939,108.853,122.343
+0714_m11,mannitol,20260714_drought_kinematics,B,8,750.31,27.8185,166.934,154.03
+0714_m13,mannitol,20260714_drought_kinematics,B,11,582.486,23.9282,101.5,104.652
+0714_m14,mannitol,20260714_drought_kinematics,B,12,512.061,19.7107,85.2604,107.496
+0714_m2,mannitol,20260714_drought_kinematics,B,11,574.442,22.5022,100.801,109.393
+0714_m4,mannitol,20260714_drought_kinematics,B,6,562.131,23.2135,122.47,143.665
+0714_m5,mannitol,20260714_drought_kinematics,B,12,640.371,22.6016,114.713,132.037
+0714_m7,mannitol,20260714_drought_kinematics,B,11,509.769,21.2089,103.975,140.415
+0714_m8,mannitol,20260714_drought_kinematics,B,12,555.601,19.7756,75.1792,106.38
+0714_m9,mannitol,20260714_drought_kinematics,B,10,605.519,22.7026,106.846,116.868
+0721_c1,control,20260721_recovery_kinematics,B,12,654.335,32.3831,190.988,150.744
+0721_c2,control,20260721_recovery_kinematics,B,10,831.571,36.5503,336.319,242.487
+0721_c3,control,20260721_recovery_kinematics,B,11,891.997,38.8356,312.302,200.09
+0721_c4,control,20260721_recovery_kinematics,B,12,920.054,37.0794,301.188,205.27
+0721_c5,control,20260721_recovery_kinematics,B,12,840.398,35.86,266.878,188.319
+0721_c6,control,20260721_recovery_kinematics,B,12,774.519,37.7265,247.088,164.541
+0721_c7,control,20260721_recovery_kinematics,B,12,592.658,34.7493,178.072,130.636
+0721_c8,control,20260721_recovery_kinematics,B,11,835.08,34.3783,264.974,195.781
+0721_c9,control,20260721_recovery_kinematics,B,11,768.057,32.009,235.104,188.901
+0721_m1,mannitol then control,20260721_recovery_kinematics,B,12,614.92,30.9362,173.093,140.2
+0721_m10,mannitol then control,20260721_recovery_kinematics,B,12,616.219,27.2344,155.272,150.536
+0721_m11,mannitol then control,20260721_recovery_kinematics,B,11,628.397,27.2891,151.184,137.14
+0721_m12,mannitol then control,20260721_recovery_kinematics,B,9,618.656,26.2065,174.802,168.713
+0721_m2,mannitol then control,20260721_recovery_kinematics,B,12,657.977,28.1182,172.184,151.806
+0721_m3,mannitol then control,20260721_recovery_kinematics,B,12,548.686,25.5396,153.57,155.263
+0721_m4,mannitol then control,20260721_recovery_kinematics,B,12,628.748,29.6723,156.773,129.895
+0721_m5,mannitol then control,20260721_recovery_kinematics,B,11,638.126,30.1801,172.771,145.272
+0721_m6,mannitol then control,20260721_recovery_kinematics,B,11,621.864,29.073,165.195,143.214
+0721_m7,mannitol then control,20260721_recovery_kinematics,B,12,630.016,27.5318,161.333,146.295
+0721_m8,mannitol then control,20260721_recovery_kinematics,B,12,618.836,27.2907,152.63,138.488
+0721_m9,mannitol then control,20260721_recovery_kinematics,B,12,593.606,25.7212,138.514,128.192
+0727_cc1,control then control,20260727_recovery_kinematics,B,5,1002.07,36.4032,350.39,244.597
+0727_cc2,control then control,20260727_recovery_kinematics,B,5,993.434,35.6458,335.154,238.569
+0727_cc3,control then control,20260727_recovery_kinematics,B,12,768.309,34.247,203.591,150.757
+0727_cc4,control then control,20260727_recovery_kinematics,B,10,783.95,34.2121,221.929,164.402
+0727_cc5,control then control,20260727_recovery_kinematics,B,9,899.131,34.0426,320.231,260.835
+0727_cc6,control then control,20260727_recovery_kinematics,B,7,871.844,34.7592,253.207,187.793
+0727_mc1,mannitol then control,20260727_recovery_kinematics,B,12,685.092,25.5228,173.891,175.165
+0727_mc10,mannitol then control,20260727_recovery_kinematics,B,12,687.765,29.8515,190.805,161.137
+0727_mc11,mannitol then control,20260727_recovery_kinematics,B,12,652.926,26.7956,172.928,170.962
+0727_mc13,mannitol then control,20260727_recovery_kinematics,B,12,519.868,26.7328,115.511,108.139
+0727_mc14,mannitol then control,20260727_recovery_kinematics,B,12,637.726,26.0977,173.735,176.804
+0727_mc2,mannitol then control,20260727_recovery_kinematics,B,10,616.986,28.7676,170.868,151.389
+0727_mc3,mannitol then control,20260727_recovery_kinematics,B,11,693.172,28.0625,195.613,176.5
+0727_mc4,mannitol then control,20260727_recovery_kinematics,B,12,726.289,31.1619,185.121,151.735
+0727_mc5,mannitol then control,20260727_recovery_kinematics,B,12,690.114,26.8089,188.742,180.692
+0727_mc6,mannitol then control,20260727_recovery_kinematics,B,11,713.91,21.7078,158.847,185.978
+0727_mc7,mannitol then control,20260727_recovery_kinematics,B,12,653.61,25.1795,162.722,163.487
+0727_mc8,mannitol then control,20260727_recovery_kinematics,B,12,644.958,27.7512,167.028,150.516
+0727_mc9,mannitol then control,20260727_recovery_kinematics,B,12,632.264,30.0105,175.781,147.035
+0727_mm1,mannitol then mannitol,20260727_recovery_kinematics,B,12,696.423,24.656,161.982,162.741
+0727_mm2,mannitol then mannitol,20260727_recovery_kinematics,B,9,691.748,26.5072,172.549,174.423
+0727_mm3,mannitol then mannitol,20260727_recovery_kinematics,B,11,652.258,25.7118,167.872,177.004
+0727_mm4,mannitol then mannitol,20260727_recovery_kinematics,B,12,744.279,25.0573,158.903,159.737
+0727_mm7,mannitol then mannitol,20260727_recovery_kinematics,B,12,629.788,22.6117,136.478,151.134
+0708_c10,control,20260708_drought_kinematics,C,1,724.857,40.4726,357.616,230.403
+0708_c11,control,20260708_drought_kinematics,C,1,948.258,43.1201,398.431,235.092
+0708_c6,control,20260708_drought_kinematics,C,2,657.68,38.9686,279.809,185.441
+0708_c9,control,20260708_drought_kinematics,C,2,783.9,35.759,246.313,174.029
+0708_m1,mannitol,20260708_drought_kinematics,C,5,541.026,27.6841,200.887,209.515
+0708_m11,mannitol,20260708_drought_kinematics,C,2,1580.44,19.9874,97.6854,125.457
+0708_m7,mannitol,20260708_drought_kinematics,C,1,743.872,34.8442,235.887,171.453
+0708_m8,mannitol,20260708_drought_kinematics,C,3,300.087,20.7097,152.245,237.25
+0708_m9,mannitol,20260708_drought_kinematics,C,3,981.363,38.1606,182.719,122.962
+0711_c1,control,20260711_drought_kinematics,C,1,893.19,39.5324,447.934,297.314
+0711_c5,control,20260711_drought_kinematics,C,2,651.244,28.4968,212.676,209.622
+0711_c8,control,20260711_drought_kinematics,C,1,1011.91,39.3822,225.679,143.385
+0711_m10,mannitol,20260711_drought_kinematics,C,1,782.28,16.9409,133.312,200.724
+0711_m2,mannitol,20260711_drought_kinematics,C,1,496.803,26.2332,98.5207,94.3752
+0711_m3,mannitol,20260711_drought_kinematics,C,2,497.069,31.7287,122.347,98.4477
+0711_m4,mannitol,20260711_drought_kinematics,C,1,592.336,29.3225,127.741,109.395
+0711_m6,mannitol,20260711_drought_kinematics,C,2,522.559,13.8762,127.397,282.808
+0714_c5,control,20260714_drought_kinematics,C,2,617.173,30.3792,295.36,273.827
+0714_c6,control,20260714_drought_kinematics,C,1,789.716,29.2071,273.481,243.188
+0714_c9,control,20260714_drought_kinematics,C,4,669.678,26.4513,362.694,448.462
+0714_m10,mannitol,20260714_drought_kinematics,C,1,375.345,16.0057,129.981,247.611
+0714_m14,mannitol,20260714_drought_kinematics,C,1,456.431,14.936,85.8809,150.703
+0714_m4,mannitol,20260714_drought_kinematics,C,1,489.959,20.4826,190.911,271.306
+0714_m7,mannitol,20260714_drought_kinematics,C,2,280.533,11.3187,82.2057,246.851
+0721_c1,control,20260721_recovery_kinematics,C,1,737.556,26.442,277.317,281.233
+0721_c2,control,20260721_recovery_kinematics,C,3,822.769,34.495,400.196,317.868
+0721_c7,control,20260721_recovery_kinematics,C,1,551.161,37.3237,171.558,115.901
+0721_c9,control,20260721_recovery_kinematics,C,2,819.001,29.7445,200.409,170.162
+0721_m10,mannitol then control,20260721_recovery_kinematics,C,1,374.503,22.8267,239.182,352.487
+0721_m2,mannitol then control,20260721_recovery_kinematics,C,1,699.748,29.965,198.599,168.283
+0721_m3,mannitol then control,20260721_recovery_kinematics,C,5,564.038,26.7626,205.079,214.285
+0721_m4,mannitol then control,20260721_recovery_kinematics,C,2,813.129,20.3352,96.238,105.777
+0721_m5,mannitol then control,20260721_recovery_kinematics,C,1,668.365,30.6689,197.8,163.976
+0721_m7,mannitol then control,20260721_recovery_kinematics,C,1,637.442,29.2235,196.893,172.633
+0727_cc3,control then control,20260727_recovery_kinematics,C,2,674.91,33.6495,184.704,138.374
+0727_cc5,control then control,20260727_recovery_kinematics,C,2,670.108,29.337,355.028,392.242
+0727_cc6,control then control,20260727_recovery_kinematics,C,2,724.671,35.7708,214.628,151.51
+0727_mc11,mannitol then control,20260727_recovery_kinematics,C,1,400.929,23.9764,252.287,345.482
+0727_mc14,mannitol then control,20260727_recovery_kinematics,C,2,511.116,18.9947,142.77,225.111
+0727_mc4,mannitol then control,20260727_recovery_kinematics,C,1,1694.98,7.55165,52.271,173.055
+0727_mc5,mannitol then control,20260727_recovery_kinematics,C,1,700.257,25.8219,200.75,200.246
+0727_mc6,mannitol then control,20260727_recovery_kinematics,C,1,789.644,32.7128,253.763,197.49
+0727_mm2,mannitol then mannitol,20260727_recovery_kinematics,C,2,598.105,21.7316,176.147,238.447
+0727_mm3,mannitol then mannitol,20260727_recovery_kinematics,C,2,491.036,20.1856,164.562,257.629
+0727_mm7,mannitol then mannitol,20260727_recovery_kinematics,C,1,555.071,20.4701,119.683,149.758
