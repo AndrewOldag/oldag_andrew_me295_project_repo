@@ -75,3 +75,4 @@ Finished sessions can be closed. A new task gets a new name and a new inbox.
 | rag | course | wip/rag | spec 2026-11-02 B | to start (2026-11-02) |
 | compound | course | wip/compound | spec 2026-11-18 D, E | to start (2026-11-18) |
 | argon-audit | course | audit/argon | spec 2026-11-03 | to start (2026-11-03); Antigravity, Gemini 4 Argon; rules in `AGENTS.md` |
+| bio-result | course | wip/bio-result | spec 2026-12-07_drought-strain-rate | to start (2026-12-07) |
