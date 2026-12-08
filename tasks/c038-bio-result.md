@@ -3,11 +3,11 @@ id: c038
 title: one strain-rate result from the drought roots, accepted vs all windows
 lane: course
 owner: bio-result
-state: queued
+state: working
 branch: wip/bio-result
 host: VM (cluster fetch only)
 created: 2026-12-07 18:55
-last_update: 2026-12-07 18:55
+last_update: 2026-12-07 18:47
 blocker: none
 done_marker: results/2026-12-07_drought_strain_rate/README.md
 ---
