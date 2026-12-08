@@ -24,7 +24,7 @@ param(
     [int]$GapSec = 60,
     [string]$Model = ''
 )
-$known = @('dispatcher', 'real-calib', 'compound', 'audit')
+$known = @('dispatcher', 'real-calib', 'compound', 'audit', 'bio-result')
 $defaultModel = @{ 'audit' = 'claude-fable-5-2' }
 $Names = @($Names | ForEach-Object { $_ -split ',' } | ForEach-Object { $_.Trim() } | Where-Object { $_ })
 $bad = @($Names | Where-Object { $known -notcontains $_ })
